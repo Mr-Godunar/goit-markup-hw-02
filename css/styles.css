@@ -1,0 +1,176 @@
+:root {
+    --logotype-font: "Raleway", sans-serif;
+        --title-font: "Roboto", sans-serif;
+    --primary-brand-color: #4D5AE5;
+    --pressed-state-color: #404BBF;
+    --dark-color: #2E2F42;
+    --success-color: 49, 208, 170;
+    --text-color: #434455;
+    --subtle-xolor: #8E8F99;
+    --accent-color: #E7E9FC;
+    --light-color: #F4F4FD;
+    --modal-overlay-color: 46, 47, 66;
+    --hero-background-color: 46, 47, 66;
+    --white-background-color: #FFFFFF;
+    --modal-background-color: #FCFCFC;
+}
+
+.logo{
+    font-family: var(--logotype-font);
+    color: var(--dark-color);
+    font-weight: 700;
+}
+.logo-web{
+    font-family: var(--logotype-font);
+    color: var(--primary-brand-color);
+}
+.body {
+    font-family: var(--title-font);
+}
+h1,h2,h3 {
+    color: var(--text-color);
+}
+.last-logo {
+    font-family: var(--logotype-font);
+    display: inline-block;
+    margin-bottom: 16px;
+    color: var(--light-color);
+    font-weight: 700;
+}
+.last-logo-web {
+    color: var(--primary-brand-color);
+}
+.footer {
+    background-color: var(--dark-color);
+    padding: 100px 0;
+}
+.footer .container {
+    padding-left: 0;
+    display: block;
+}
+.footer-text {
+    height: 112px;
+    width: 264px;
+    margin: 156px auto 0 auto;
+}
+.last-inf {
+    color: var(--light-color);
+    max-width: 264px;
+    line-height: 1.5;
+}
+.portfolio {
+    background-color: var(--white-background-color);
+    margin: 120px 0;
+}
+.main-theme {
+    background-color: var(--dark-color);
+    padding: 188px 0;
+    text-align: center;
+}
+.main-text {
+    margin: 0 auto 48px auto;
+    color: var(--white-background-color);
+    font-size: 56px;
+    line-height: 1.07;
+    width: 496px;
+}
+.button-first {
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--primary-brand-color);
+    color: var(--white-background-color);
+    font-weight: 500;
+    min-width: 169px;
+    height: 56px;
+}
+.about-us {
+    background-color: var(--white-background-color);
+}
+.header-text {
+    color: var(--dark-color);
+}
+a {
+    text-decoration: none;
+}
+.team {
+    background-color: var(--light-color);
+    padding: 120px 0;
+}
+ul {
+    list-style-type: none;
+}
+.member {
+    background-color: var(--white-background-color);
+    width: 264px;
+    text-align: center;
+}
+.true-material {
+    padding: 32px 16px;
+    border: 1px solid var(--accent-color);
+    border-top: none;
+}
+.about-us-text {
+    display: flex;
+    gap: 24px;
+}
+.about-us-size {
+    width: 264px;
+    height: 104px;
+}
+.navigation {
+    display: flex;
+    gap: 40px;
+    margin-left: 76px;
+}
+.information {
+    display: flex;
+    gap: 40px;
+    margin-left: auto;
+}
+.name-team {
+    text-align: center;
+    font-weight: 700;
+}
+.our-members {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+.our-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px 24px;
+}
+.icon {
+    width: calc((100% - 48px) / 3);
+}
+.container {
+    width: 1128px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+header {
+    border-bottom: 1px solid var(--accent-color);
+    padding: 24px 0;
+}
+header .container {
+    display: flex;
+    align-items: center;
+}
+.about-us-text li {
+    width: calc((100% - 72px) / 4);
+    padding: 24px;
+}
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 72px;
+}
