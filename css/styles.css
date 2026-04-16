@@ -14,6 +14,21 @@
     --white-background-color: #FFFFFF;
     --modal-background-color: #FCFCFC;
 }
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
 
 .logo{
     font-family: var(--logotype-font);
@@ -70,8 +85,6 @@ h1,h2,h3 {
 .main-text {
     margin: 0 auto 48px auto;
     color: var(--white-background-color);
-    font-size: 56px;
-    line-height: 1.07;
     width: 496px;
 }
 .button-first {
@@ -90,7 +103,18 @@ h1,h2,h3 {
     background-color: var(--white-background-color);
 }
 .header-text {
+    display: block;
+    padding: 24px 0;
     color: var(--dark-color);
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.header-text:hover,
+.header-text:focus {
+    color: var(--pressed-state-color);
+}
+.button-first:hover,
+.button-first:focus {
+    background-color: var(--pressed-state-color);
 }
 a {
     text-decoration: none;
@@ -154,7 +178,6 @@ ul {
 }
 header {
     border-bottom: 1px solid var(--accent-color);
-    padding: 24px 0;
 }
 header .container {
     display: flex;
